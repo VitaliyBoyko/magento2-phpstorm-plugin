@@ -9,7 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0).
 
 ### Security
 
-- Update Gradle to 9.9.3 with verified distribution integrity, including fixes for dependency verification bypasses and daemon registry trust and permission vulnerabilities.
+- Update Gradle to 9.9.4 with verified distribution integrity, including fixes for Kotlin DSL plugin accessor code injection, repository content-filter bypasses, dependency verification bypasses and daemon registry trust and permission vulnerabilities.
 
 ### Added
 
